@@ -1,0 +1,15 @@
+{
+  "gallery_id": "gallery-059",
+  "source_name": "2022-01-20_16_13_26.kfb",
+  "source_format": "KFB",
+  "width": 10054,
+  "height": 10216,
+  "total_tiles": 548,
+  "completed_tiles": 548,
+  "has_label": true,
+  "jpeg_quality": 72,
+  "jpeg_subsampling": 2,
+  "tile_size": 512,
+  "super_tile_size": 2048,
+  "encode_workers": 4
+}
